@@ -1,0 +1,23 @@
+# Virtual environment
+nst_env/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings (optional - if you don't want to share)
+.vscode/
+
+# Data files (if large)
+*.jpg
+*.png
+*.jpeg
+*.mp4
+*.npy
+
+# Experiment outputs (optional)
+experiments/
+experiment/
