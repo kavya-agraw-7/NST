@@ -1,0 +1,15 @@
+content_dir: D:/Prime_classes/NST/content_data
+vgg: D:/Prime_classes/NST/vgg_normalised.pth
+style_dir: D:/Prime_classes/NST/style_data
+experiment: experiment2
+final_size: 256
+content_size: 256
+style_size: 256
+batch_size: 2
+crop: True
+lr: 0.0001
+lr_decay: 5e-05
+epochs: 2
+content_weight: 1.0
+style_weight: 10.0
+log_interval: 1
